@@ -1,0 +1,2 @@
+
+{"items": [{"item": "Pizza", "qty": 5, "price": 1000}, {"item": "Burger", "qty": 5, "price": 500}, {"item": "Pasta", "qty": 6, "price": 900}, {"item": "Fries", "qty": 5, "price": 400}, {"item": "Coke", "qty": 4, "price": 200}], "total": 3150.0, "subtotal": 3000, "gst": 150.0, "discount": 0.0}
